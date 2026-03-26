@@ -2,8 +2,6 @@ node_modules
 .next
 out
 dist
-.env.local
-.env
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
@@ -12,3 +10,4 @@ coverage
 
 .npm-cache
 .test-dist
+config.bat
